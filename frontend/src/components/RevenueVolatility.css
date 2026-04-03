@@ -1,0 +1,73 @@
+.revenue-volatility {
+  padding: 2rem 0;
+}
+
+.revenue-comparison {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 2rem;
+}
+
+.revenue-period {
+  flex: 1;
+  text-align: center;
+}
+
+.period-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gray-600);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.period-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 0.25rem;
+}
+
+.period-avg {
+  font-size: 0.875rem;
+  color: var(--gray-500);
+}
+
+.revenue-arrow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.arrow-icon {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.arrow-icon.up {
+  color: var(--success-color);
+}
+
+.arrow-icon.down {
+  color: var(--danger-color);
+}
+
+.change-percent {
+  font-size: 1.5rem;
+  font-weight: 700;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+}
+
+.change-percent.positive {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.change-percent.negative {
+  background: #fee2e2;
+  color: #991b1b;
+}
